@@ -11,3 +11,46 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.header {
+  background-color: beige;
+  display: flex;
+  justify-content: space-between;
+  color: midnightblue;
+  height: max-content;
+  align-items: center;
+}
+
+.header-heading {
+  display: flex;
+  align-items: center;
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.nav-list-item {
+  margin-right: 2rem;
+  margin-left: 1.5rem;
+  color: midnightblue;
+  font-size: 16px;
+  padding: 5px 10px;
+
+}
+
+.nav-list-item:hover {
+ background-color: midnightblue;
+ padding: 5px 10px;
+ border-radius: 50px;
+ color: beige;
+}
