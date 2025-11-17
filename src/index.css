@@ -54,3 +54,107 @@ code {
  border-radius: 50px;
  color: beige;
 }
+
+.travel-header {
+  background-color: #F55A5A;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aliceblue;
+  font-family: inter 'Times New Roman', Times, serif;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.travel-globe-image {
+  margin: 0;
+}
+
+.travel-header-heading {
+  padding: 0px 5px;
+}
+
+.travel-section {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  margin: 20px 10px 20px 40px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.travel-place-image {
+  margin-right: 20px;
+}
+
+.travel-place-text {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.travel-place-text-location {
+  font-size: 1rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.travel-place-loc-icon {
+  margin-right: 5px;
+}
+
+.travel-place-loc-link {
+  margin-left: 10px;
+}
+
+.travel-place-name {
+  margin: 3px 0px;
+}
+
+.travel-place-date {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.travel-place-desc {
+  margin: 5px 0px;
+  font-size: 1rem;
+}
+
+.joke-heading {
+  text-align: center;
+}
+
+.joke-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 20px;
+  background-color: ghostwhite
+
+}
+
+.joke-card {
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 5px 10px black;
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: aliceblue;
+}
+
+.joke-question {
+  padding: 10;
+  color: #F55A5A;
+  font-weight: bolder;
+}
+
+.joke-answer {
+  padding: 10;
+  color: blue;
+}
+
+.joke-reacts {
+  display: flex;
+  justify-content: space-between;
+}

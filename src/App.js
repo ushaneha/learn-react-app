@@ -3,29 +3,16 @@ import './App.css';
 import Header from './components/Header';
 import MainContent from './components/MainContent';
 import Footer from './components/Footer';
-
-
-// function MyCustomCompnent() {
-//   return(
-//   <>
-//     <h1>Components:</h1>
-//     <p>Components are nothing but javascript functions which return html code.</p>
-//     <p>Components are reusable</p>
-//   </>
-// )
-// }
+import TravelJournal from './components/projects/TravelJournal/TravelJournal'
+import Joke from './components/projects/Jokes/Joke'
 
 function App() {
   return (
     <div>
-      {/* <header>
-        <h1>Header</h1>
-      </header> */}
-      {/* <MyCustomCompnent /> */}
-      {/* <PageThree /> */}
-
     <Header />
     <MainContent />
+    <TravelJournal />
+    <Joke />
     <Footer />
     </div>
   );
