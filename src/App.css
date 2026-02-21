@@ -36,3 +36,405 @@
     transform: rotate(360deg);
   }
 }
+ .recipe-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: brown 1px solid;
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06);
+  font-family: Helvetica, sans-serif;
+  margin-bottom: 20px;
+ }
+
+ .recipe-logo {
+  height: 80px;
+ }
+
+ .recipe-heading {
+  color: brown;
+ }
+
+ .recipe-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 20px 50px;
+ }
+
+ .recipe-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+ }
+
+ .recipe-input {
+  margin: 10px 10px;
+  padding: 8px 24px;
+ }
+
+ .recipe-input-text {
+  border-radius: 10px;
+  border: 1px brown solid;
+  color: maroon;
+  width: 500px;
+ }
+
+ .recipe-input-button {
+  border-radius: 10px;
+  border: 1px brown solid;
+  background-color: maroon;
+  color: white;
+ }
+
+  .recipe-input-button:hover {
+  color: maroon;
+  background-color: rgb(244, 220, 220);
+  }
+
+  .recipe-ing-list {
+    line-height: 1cm;
+    font-size: 18px;
+  }
+
+  .recipe-get-container{
+   border: 2px solid maroon;
+   padding: 2em;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin: auto;
+   width: 60%;
+  }
+  .recipe-get-h3{
+    margin: 0;
+  }
+  .recipe-get-button{
+    border-radius: 10px;
+  border: 1px brown solid;
+  background-color: maroon;
+  color: white;
+  padding: 8px 24px;
+  }
+
+  .recipe-get-button:hover {
+  color: maroon;
+  background-color: rgb(244, 220, 220);
+  }
+
+
+
+.counter-body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #262626;
+    color: #D9D9D9;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.counter-container > h1 {
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+  
+.counter {
+    display: flex;
+    align-items: flex-end;
+    align-self: center;
+    margin-top: 40px;
+}
+
+.counter > button {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background-color: #737373;
+    color: #D9D9D9;
+    font-size: 1.5rem;
+}
+
+.counter > button:hover {
+    background-color: #404040;
+    color: #D9D9D9;
+}
+
+.count {
+    background-color: white;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #262626;
+    margin-block: 0 10px;
+    font-size: 2rem;
+}
+
+.plus {
+    margin-left: -20px;
+}
+
+.minus {
+    margin-right: -20px;
+    z-index: 1;
+}
+
+.reset {
+  height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background-color: #737373;
+    color: #D9D9D9;
+    font-size: 1.5rem;
+}
+
+.card-body {
+    background-color: #0C4A6E;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.card-main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    width: 190px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    height: 350px;
+}
+
+.card .avatar {
+    height: 150px;
+    width: 150px;
+    padding: 10%;
+    padding-bottom: 0;
+}
+
+.card .name {
+    margin-block: 13px;
+    color: #333333;
+}
+
+.card .info {
+    padding: 10px;
+    width: 190px;
+}
+
+.card .favorite {
+    width: 25px;
+    cursor: pointer;
+}
+
+.card .contact {
+    font-size: 0.75rem;
+    color: gray;
+    margin-block: 7px;
+}
+
+.card .favorite-button {
+    border: none;
+    background: transparent;
+}
+
+.card .favorite-button:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.form-body {
+    margin: 0;
+    padding: 10px;
+    background-color: #2DD4BF;
+    color: #262626;
+}
+
+.form-h1 {
+    text-align: center;
+}
+
+.form-form {
+    padding-inline: 40px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+}
+
+.form-label {
+    margin-bottom: 4px;
+}
+
+.form-input {
+    border-radius: 100px;
+    border: 1px solid #0D9488;
+    height: 2rem;
+    text-indent: 10px;
+}
+
+.form-button {
+    border-radius: 100px;
+    border: 1px solid #0D9488;
+    padding: 10px 30px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.1s ease-in-out;
+}
+
+.form-button:hover {
+    background-color: #115E59;
+    border-color: #042F2E;
+    color: white;
+}
+
+.pad-body {
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pad-container {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.pad-button {
+    height: 100px;
+    width: 100px;
+    border: 3px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.off{
+  opacity: 0.1;
+}
+
+.on{
+  opacity: 1;
+}
+
+.meme-body {
+    font-family: "Karla", sans-serif;
+    margin: 0;
+}
+
+.meme-main {
+    margin-inline: auto;
+    padding: 36px;
+    max-width: 600px;
+}
+
+.meme-header {
+    display: flex;
+    align-items: center;
+    height: 65px;
+    background: linear-gradient(90deg, #672280 1.18%, #A626D3 100%);
+    color: white;
+    padding: 20px;
+}
+
+.meme-header > img {
+    height: 100%;
+    margin-right: 6px;
+}
+
+.meme-header > h1 {
+    font-size: 1.25rem;
+    margin-right: auto;
+}
+
+.meme-form {
+    display: grid;
+    grid-template: auto auto / 1fr 1fr;
+    gap: 17px;
+    margin-bottom: 17px;
+}
+
+.meme-form input {
+    width: 100%;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #D5D4D8;
+    text-indent: 5px;
+}
+
+.meme-form button {
+    grid-column: 1 / -1;
+    border-radius: 5px;
+    background: linear-gradient(90.41deg, #711F8D 1.14%, #A818DA 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.meme-form input, .meme-form button {
+    min-height: 40px;
+    font-family: "Karla", sans-serif;
+}
+
+.meme {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.meme > img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+.meme span {
+    position: absolute;
+    text-align: center;
+    margin-block: 15px;
+    padding-inline: 5px;
+    font-family: impact, sans-serif;
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: white;
+    letter-spacing: 1px;
+    text-shadow:
+        2px 2px 0 #000,
+        -2px -2px 0 #000,
+        2px -2px 0 #000,
+        -2px 2px 0 #000,
+        0 2px 0 #000,
+        2px 0 0 #000,
+        0 -2px 0 #000,
+        -2px 0 0 #000,
+        2px 2px 5px #000;
+}
+
+.meme-bottom {
+    bottom: 0;
+}
+
+.meme-top {
+    top: 0;
+}
